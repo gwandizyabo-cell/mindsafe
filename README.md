@@ -1,4 +1,3 @@
-# 🧠 MindSafe - Tokenized Mental Health Counseling DAO
 
 ## Overview
 
